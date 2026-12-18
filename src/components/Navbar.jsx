@@ -57,7 +57,7 @@ export default function Navbar() {
             onClick={(e) => scrollToSection(e, 'faq')}
           >
             <span className="nav__num">02</span>
-            <span className="nav__label">FAQ</span>
+            <span className="nav__label">FAQ &amp; PRICING</span>
           </a>
           <a 
             href="#founder-pass" 
