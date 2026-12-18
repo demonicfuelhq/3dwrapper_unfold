@@ -44,6 +44,12 @@ const faqs = [
     answer:
       'The unreasonably ambitious. Creators, athletes, founders, gamers, students, artists, and anyone obsessed with their craft. Not everyone wants wings ;)',
   },
+  {
+    id: '08',
+    question: 'How much does Demonic Fuel cost?',
+    answer:
+      'Your daily dose of obsession starts at around ₹35 per strip. And the more you stock up, the better it gets. With our larger bundles, the cost can come down to around ₹20 per strip.',
+  },
 ];
 
 const FaqItem = memo(function FaqItem({ faq, isOpen, onToggle }) {
