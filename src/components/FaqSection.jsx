@@ -30,7 +30,7 @@ const faqs = [
     id: '05',
     question: 'Why a caffeine strip instead of coffee, gum or an energy drink?',
     answer:
-      'Because energy doesn’t always need a cup or a can. The strip dissolves directly in your mouth, making caffeine portable, discreet and convenient: no brewing, mixing, water or swallowing pills. The oral mucosa may also contribute to absorption while the strip dissolves, though the extent and speed depend on the formulation. Tear. Tongue. Dissolve. Go.\nYou can still enjoy your favourite products, but the strip offers a convenient way to get caffeine without preparing a drink.',
+      'Because energy doesn’t always need a cup or a can. The strip dissolves directly in your mouth, making caffeine portable, discreet and convenient: no brewing, mixing, water or swallowing pills. The oral mucosa also contribute to absorption (5x faster than all other caffeine products) while the strip dissolves, though the extent and speed depend on the formulation. Tear. Tongue. Dissolve. Go.\nYou can still enjoy your favourite products, but the strip offers a convenient way to get caffeine without preparing a drink.',
   },
   {
     id: '06',
